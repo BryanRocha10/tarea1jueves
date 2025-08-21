@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+}
+.c1{
+    background-color:rgb(207, 26, 26);
+    color: aliceblue;
+    padding: 10px;
+}
+.c2{
+    background-color: yellow;
+    padding: 20px;
+}
+.c2-1{
+    background-color: aquamarine;
+    margin: 20px;
+    padding: 20px;
+    border: 7px;
+    border-style:dashed;
+    border-color: blue;
+}
+.c2-2{
+    background-color: aquamarine;
+    margin: 20px;
+    padding: 20px;
+    border: 7px;
+    border-style: dotted;
+    border-color: blue;
+}
+.c3{
+    background-color: rgb(80, 233, 80);
+    padding: 20px;
+}
+.hijo{
+    background-color: greenyellow;
+    padding: 20px;
+    border: 5px;
+    border-style: solid;
+}
+.c4{
+    background-color: aqua;
+    padding: 40px;
+   
+}
+.c4-1{
+    background-color: red;
+    padding: 50px;
+    border-radius: 50%;
+    border: 5px;
+    border-style: solid
+}
+.c4-2{
+    background-color: yellow;
+    padding: 40px;
+    border-radius: 50%;
+    margin-left: 150px;
+    border: 5px;
+    border-style: solid
+}
+.c4-3{
+    background-color: greenyellow;
+    padding: 30px;
+    border-radius: 50%;
+    text-align: center;
+    border: 5px;
+    border-style: solid
+}
